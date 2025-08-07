@@ -1,0 +1,132 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Modern Glassmorphism Status Page Design System */
+
+@layer base {
+  :root {
+    /* Base Colors - Glassmorphism Theme */
+    --background: 240 10% 3.9%;
+    --foreground: 0 0% 98%;
+    
+    /* Glassmorphism Cards */
+    --glass-background: 240 10% 7%;
+    --glass-border: 240 3.7% 15.9%;
+    --glass-foreground: 0 0% 98%;
+    
+    /* Status Colors */
+    --status-operational: 142 76% 36%;
+    --status-degraded: 48 96% 53%;
+    --status-outage: 0 84% 60%;
+    --status-maintenance: 262 83% 58%;
+    
+    /* Primary Gradient */
+    --primary: 262 83% 58%;
+    --primary-foreground: 0 0% 98%;
+    --primary-glow: 262 83% 70%;
+    
+    /* Secondary */
+    --secondary: 240 3.7% 15.9%;
+    --secondary-foreground: 0 0% 98%;
+    
+    /* Accent */
+    --accent: 240 4.8% 95.9%;
+    --accent-foreground: 240 5.9% 10%;
+    
+    /* Muted */
+    --muted: 240 3.7% 15.9%;
+    --muted-foreground: 240 5% 64.9%;
+    
+    /* Destructive */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+    
+    /* Border & Input */
+    --border: 240 3.7% 15.9%;
+    --input: 240 3.7% 15.9%;
+    --ring: 262 83% 58%;
+    
+    /* Cards */
+    --card: 240 10% 7%;
+    --card-foreground: 0 0% 98%;
+    
+    /* Popover */
+    --popover: 240 10% 7%;
+    --popover-foreground: 0 0% 98%;
+    
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(262 83% 58%), hsl(262 83% 70%));
+    --gradient-glass: linear-gradient(135deg, hsl(240 10% 7% / 0.8), hsl(240 3.7% 15.9% / 0.3));
+    --gradient-status-operational: linear-gradient(135deg, hsl(142 76% 36%), hsl(142 76% 46%));
+    --gradient-status-degraded: linear-gradient(135deg, hsl(48 96% 53%), hsl(48 96% 63%));
+    --gradient-status-outage: linear-gradient(135deg, hsl(0 84% 60%), hsl(0 84% 70%));
+    
+    /* Glass Effects */
+    --glass-blur: blur(12px);
+    --glass-shadow: 0 8px 32px 0 hsl(0 0% 0% / 0.37);
+    --glass-border-gradient: linear-gradient(135deg, hsl(240 3.7% 15.9% / 0.7), hsl(240 3.7% 15.9% / 0.3));
+    
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-spring: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    
+    --radius: 12px;
+  }
+
+  .light {
+    --background: 0 0% 100%;
+    --foreground: 240 10% 3.9%;
+    
+    --glass-background: 0 0% 100%;
+    --glass-border: 240 5.9% 90%;
+    --glass-foreground: 240 10% 3.9%;
+    
+    --primary: 262 83% 58%;
+    --primary-foreground: 0 0% 98%;
+    
+    --secondary: 240 4.8% 95.9%;
+    --secondary-foreground: 240 5.9% 10%;
+    
+    --muted: 240 4.8% 95.9%;
+    --muted-foreground: 240 3.8% 46.1%;
+    
+    --accent: 240 4.8% 95.9%;
+    --accent-foreground: 240 5.9% 10%;
+    
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+    
+    --border: 240 5.9% 90%;
+    --input: 240 5.9% 90%;
+    --ring: 262 83% 58%;
+    
+    --card: 0 0% 100%;
+    --card-foreground: 240 10% 3.9%;
+    
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 10% 3.9%;
+    
+    --gradient-glass: linear-gradient(135deg, hsl(0 0% 100% / 0.8), hsl(240 5.9% 90% / 0.3));
+    --glass-shadow: 0 8px 32px 0 hsl(0 0% 0% / 0.1);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+  
+}
+
+@layer components {
+  .glass-button {
+    @apply bg-glass/50 backdrop-blur-sm border border-glass-border/50 hover:bg-glass/70 transition-all duration-200;
+  }
+}
